@@ -1,0 +1,6 @@
+{
+  "name": "CallTracker Enterprise",
+  "description": "Full-stack Call Tracker Management System with PostgreSQL, RBAC, Employee & Customer Management, Call & Visit Logging, Live GPS Tracking, Attendance, Leave, Payroll, and Reports.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
